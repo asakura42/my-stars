@@ -197,7 +197,6 @@
 - [spacevim](#spacevim)
 - [sqlite](#sqlite)
 - [stable-diffusion](#stable-diffusion)
-- [static-site-generator](#static-site-generator)
 - [svelte](#svelte)
 - [tailwind](#tailwind)
 - [tailwindcss](#tailwindcss)
@@ -2704,11 +2703,6 @@
 ## stable-diffusion 
 
 - [AthenicAI/Once-Upon-AI-Time](https://github.com/AthenicAI/Once-Upon-AI-Time) - GPT-3 and Stable Diffusion powered short story generator
-
-## static-site-generator 
-
-- [chriskthomas/linkfree-generator](https://github.com/chriskthomas/linkfree-generator) - A simple, free, open-source, and self-hosted alternative to linktree
-- [john-bokma/tumblelog](https://github.com/john-bokma/tumblelog) - A static tumblelog generator available as both a Perl and Python version
 
 ## svelte 
 
