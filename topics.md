@@ -218,6 +218,7 @@
 - [unreal-engine](#unreal-engine)
 - [userscript](#userscript)
 - [v2ray](#v2ray)
+- [vibe-coding](#vibe-coding)
 - [video](#video)
 - [vim](#vim)
 - [visualization](#visualization)
@@ -1611,6 +1612,7 @@
 
 ## others 
 
+- [mjmirza/patterns](https://github.com/mjmirza/patterns) - Master level software patterns reference. 18 dimensions per entry, every claim cited and verified.
 - [f1yingbanana/kazusa](https://github.com/f1yingbanana/kazusa) - Multi-agent AI world simulation sandbox. Simulate all your waifu/husband in a single world sandbox in real-time on your computer and watch their interactions.
 - [Dthen/redlib-mcp-server](https://github.com/Dthen/redlib-mcp-server) - MCP server for Redlib
 - [kaixinbaba/awesome-rea](https://github.com/kaixinbaba/awesome-rea) - Open-source reverse-engineering projects, reimplementations and compatible alternatives. Primary sources, licenses and honest limits; REA usage optional.
@@ -2914,6 +2916,10 @@
 - [mahdibland/V2RayAggregator](https://github.com/mahdibland/V2RayAggregator) - Collect Lots of Shadowsocks, ShadowsocksR, Trojan, Vmess from Public Sources & Filter Best Nodes By Speed
 - [tindy2013/subconverter](https://github.com/tindy2013/subconverter) - Utility to convert between various subscription format
 - [TunMax/tun2socks_gui_for_windows](https://github.com/TunMax/tun2socks_gui_for_windows) - A simple gui for tun2socks on windows. 配合v2ray、ss等客户端(eg. v2rayN)，可使其实现tun模式。
+
+## vibe-coding 
+
+- [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) - A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
 
 ## video 
 
