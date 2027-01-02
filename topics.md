@@ -1608,6 +1608,7 @@
 
 ## others 
 
+- [digitalbiblesociety/dido](https://github.com/digitalbiblesociety/dido) - 
 - [mjmirza/patterns](https://github.com/mjmirza/patterns) - Master level software patterns reference. 18 dimensions per entry, every claim cited and verified.
 - [f1yingbanana/kazusa](https://github.com/f1yingbanana/kazusa) - Multi-agent AI world simulation sandbox. Simulate all your waifu/husband in a single world sandbox in real-time on your computer and watch their interactions.
 - [Dthen/redlib-mcp-server](https://github.com/Dthen/redlib-mcp-server) - MCP server for Redlib
